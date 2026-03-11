@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Shop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">🛍️ ModernShop</div>
+        <div class="cart-icon">🛒 <span id="cart-count">0</span></div>
+    </header>
+
+    <main class="container">
+        <section class="products-section">
+            <h1 class="section-title">Our Products</h1>
+            <div id="products-list" class="products-grid">
+                <!-- Products will be dynamically inserted here -->
+            </div>
+        </section>
+
+        <aside class="cart-section">
+            <div class="cart-panel">
+                <h2 class="cart-title">Your Cart</h2>
+                <div id="cart-items" class="cart-items-container">
+                    <!-- Cart items will go here -->
+                </div>
+                <div class="cart-summary">
+                    <div class="summary-line">
+                        <span>Total Items</span>
+                        <span id="total-items">0</span>
+                    </div>
+                    <div class="summary-line grand-total">
+                        <span>Grand Total</span>
+                        <span id="grand-total">$0.00</span>
+                    </div>
+                    <button id="checkout-btn" class="checkout-btn" disabled>Proceed to Checkout</button>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
